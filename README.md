@@ -1,3 +1,9 @@
+> **Retired 29 November 2026.** wearewacky.com is served by
+> [`wearewacky-com-redesign`](https://github.com/wacky-works-digital/wearewacky-com-redesign).
+> This repository is archived and its Vercel project `wearewacky-com` is paused
+> (unpause in Vercel to restore wearewacky-com.vercel.app). Its old Resend key
+> was revoked and removed. Kept for reference only.
+
 # 🚀 wearewacky.com
 
 > **Wacky Works Digital - Flagship Marketing Website**
